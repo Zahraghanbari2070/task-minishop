@@ -594,9 +594,7 @@ footer .logo {
 }
 
 
-/* =====================================
-   PRODUCT DETAILS - TABS DESIGN
-   ===================================== */
+ 
 
 /* Main product details container */
 .product-extra {
@@ -747,11 +745,7 @@ footer .logo {
     line-height: 2;
 }
 
-/* =====================================
-   PRODUCT DETAILS - RESPONSIVE
-   Add these rules to your existing
-   max-width: 600px media query
-   ===================================== */
+
 
 @media (max-width: 600px) {
 
@@ -948,9 +942,7 @@ footer .logo {
 
 
 
-/* =====================================
-   RESPONSIVE DESIGN - ALL WEBSITE
-   ===================================== */
+
 
 /* Tablet Screens */
 @media (max-width: 992px) {
