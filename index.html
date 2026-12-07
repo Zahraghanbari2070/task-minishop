@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+  <!DOCTYPE html>
 <html lang="en"  dir="ltr">
     <head>
         <meta charset="UTF-8">
@@ -8,84 +8,25 @@
         <title>minishop.</title>
     </head>
     <body>
-        <header class="header" >
+        <div id="homepage">
+         <header class="header" >
             <div class="logo">
                 <span>minishop</span>
             </div>
-            <div class="my-cart"  onclick="scrollToCart()">
+            <div class="my-cart"  onclick="showCartPage()">
                 🛍️ My Cart
                 <span id="my-cart-count">0</span>
             </div>
-        </header>
-        <main class="shop-content">
+         </header>
+         <main class="shop-content">
             <section class="products-section">
                 <div class="section-head">
                     <div>
                         <p class="title">CURATED FOR YOU</p>
                         <h1>Shop the collection</h1>
                     </div>
-                    <span class="number-of-products">04 products</span>
                 </div>
-                <div class="products-list">
-                    <div class="product-card">
-                        <div class="product-image">
-                            <img src="images\headphone.jpg">
-                            <span class="product-label">POPULAR</span>
-                        </div>
-                        <div class="product-info">
-                           <p class="category">AUDIO</p>
-                           <h2>wireless Headphones</h2>
-                           <p class="description">Rich sound,all day comfort</p>
-                          <div class="product-button">
-                            <span class="product-price">$50</span>
-                            <button onclick="addtocart(1)">+Add to Cart</button>
-                          </div>
-                       </div>
-                    </div>
-                    <div class="product-card">
-                        <div class="product-image">
-                            <img src="images\sneaker.jpg">
-                            <span class="product-label">NEW</span>
-                        </div>
-                        <div class="product-info">
-                            <p class="category">FOOTWEAR</p>
-                            <h2>Everyday Sneakers</h2>
-                            <p class="descrption">Fresh steps,effortless style</p>
-                        </div>
-                        <div class="product-button">
-                            <span class="product-price">$80</span>
-                            <button onclick="addtocart(2)">+Add to Cart</button>
-                        </div>
-                    </div>
-                    <div class="product-card">
-                        <div class="product-image">
-                            <img src="images\watch_cream.png">
-                        </div>
-                        <div class="product-info">
-                            <p class="category">ACCESSORIES</p>
-                            <h2>Classic wristwatch</h2>
-                            <p class="description">Timeless looks for every day.</p>
-                        </div>
-                        <div class="product-button">
-                            <span class="product-price">$120</span>
-                            <button onclick="addtocart(3)">+Add to Cart</button>
-                        </div>
-                    </div>
-                    <div class="product-card">
-                        <div class="product-image">
-                            <img src="images\backpack_cream.png">
-                        </div>
-                        <div class="product-info">
-                            <p class="category">LIFESTYLE</p>
-                            <h2>Urban Backpack</h2>
-                            <p class="description">Made for wherever you go</p>
-                        </div>
-                        <div class="product-button">
-                            <span class="product-price">$36</span>
-                            <button onclick="addtocart(4)">+Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
+                    <div class="products-list"></div>
             </section>
             <section class="shopping-cart"  id="shoppingcart">
                 <div class="cart-heading">
@@ -105,11 +46,63 @@
                     <strong id="Subtotal">$0</strong>
                 </div>
             </section>
-        </main>
-        <footer>
+         </main>
+         <footer>
             <div class="logo">
                 <span>minishop.</span>
             </div>
-        </footer>
+         </footer>
+        </div>
+        <div id="cartPage" class="cart-page" style="display: none;">
+
+            <header class="cart-page-header">
+                <div class="cart-page-logo"  onclick="showHomePage()">
+                      <span class="cart-header-bag">👜</span>
+                      <span>MiniShop</span>
+                </div>
+                <nav class="cart-header-nav">
+                    <a href="#homepage"  onclick="showHomePage()">Home</a>
+                    <a href="#"  onclick="showHomePage()">Products</a>
+                    <a href="#">Categories</a>
+                    <a href="#">About</a>
+                </nav>
+                <div class="cart-header-search">
+                    <span>⌕</span>
+                    <input type="text"  placeholder="Search products... ">
+                </div>
+                <div class="cart-header-icons">
+                    <div class="cart-header-icons">
+                        <span>♡</span>
+                        <small>0</small>
+                    </div>
+                    <div class="cart-header-icons">
+                        <span>🛒</span>
+                        <small id="cart-page-header-count">0</small>
+                    </div>
+                    <div class="cart-header-icon profile-icon">
+                        <span>👤</span>
+                    </div>
+                </div>
+            </header>
+
+            <main class="cart-page-container">
+
+                <div class="cart-page-breadcrumb">
+                   Home / My Shopping Cart
+                </div>
+
+               <h1>My Shopping Cart</h1>
+
+                <section class="cart-page-layout">
+
+                    <div class="cart-page-products">
+                       <h2>Your Products</h2>
+                     <div id="cartPageItems"></div>
+                    </div>
+
+                </section>
+
+            </main>
+        </div>
     </body>
 </html>
