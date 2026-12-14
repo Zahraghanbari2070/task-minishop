@@ -26,26 +26,9 @@
                         <h1>Shop the collection</h1>
                     </div>
                 </div>
-                    <div class="products-list"></div>
+                <div class="products-list"></div>
             </section>
-            <section class="shopping-cart"  id="shoppingcart">
-                <div class="cart-heading">
-                    <div>
-                        <p class="title">YOUR PICKS</p>
-                        <h2>Shopping cart</h2>
-                        <span id="cartcount">0</span>
-                    </div>
-                    <button class="clear-button"  onclick="clearcart()">Clear all</button>
-                </div>
-                <div id="cartitems">
-                    <div class="empty-cart">🛒</div>
-                    <p>Your cart is empty. Add something you love!</p>
-                </div>
-                <div class="Subtotal">
-                    <span>Subtotal</span>
-                    <strong id="Subtotal">$0</strong>
-                </div>
-            </section>
+          
          </main>
          <footer>
             <div class="logo">
@@ -86,23 +69,41 @@
             </header>
 
             <main class="cart-page-container">
+              
 
-                <div class="cart-page-breadcrumb">
-                   Home / My Shopping Cart
-                </div>
-
-               <h1>My Shopping Cart</h1>
-
-                <section class="cart-page-layout">
-
-                    <div class="cart-page-products">
-                       <h2>Your Products</h2>
-                     <div id="cartPageItems"></div>
+              <section class="shopping-cart"  id="shoppingcart">
+                <div class="cart-heading">
+                    <div>
+                        <p class="title">YOUR PICKS</p>
+                        <h2>Shopping cart</h2>
+                        <span id="cartcount">0</span>
                     </div>
-
-                </section>
+                    <button class="clear-button"  onclick="clearcart()">Clear all</button>
+                </div>
+                <div id="cartitems">
+                    <div class="empty-cart">🛒</div>
+                    <p>Your cart is empty. Add something you love!</p>
+                </div>
+                <div class="Subtotal">
+                    <span>Subtotal</span>
+                    <strong id="Subtotal">$0</strong>
+                </div>
+             </section>
+             <div id="cartPageItems"  style="display: none;"></div>
 
             </main>
+        </div>
+        <div id="productsDetailsPage" style="display: none;">
+            <header class="header">
+                <div class="logo" onclick="showHomePage()" style="cursor: pointer;">
+                    <span>minishop</span>
+                </div>
+                <div class="my-cart" onclick="showCartPage()">
+                    🛍️ My Cart
+                    <span class="my-cart-count">0</span>
+                </div>
+            </header>
+            <div id="productsDetailsContant"></div>
         </div>
     </body>
 </html>
