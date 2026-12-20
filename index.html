@@ -3,8 +3,8 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width">
-        <link rel="stylesheet"  href="style.css">
-        <script src="app.js" defer></script>
+        <link rel="stylesheet"  href="css/style.css">
+        <script type="module" src="js/app.js"></script>
         <title>minishop.</title>
     </head>
     <body>
@@ -26,6 +26,16 @@
                         <h1>Shop the collection</h1>
                     </div>
                 </div>
+                <div class="product-tools">
+                     <input tyle="text" id="product-search"  placeholder="Search products..." autocomplete="off" autocapitalize="off" spellcheck="false" data-lpignore="true">
+                    <div class="category-filters">
+                        <button class="filter-btn active" data-category="All">All</button>
+                        <button class="filter-btn" data-category="AUDIO">Audio</button>
+                        <button class="filter-btn" data-category="FOOTWEAR">Footwear</button>
+                        <button class="filter-btn" data-category="ACCESSORIES">Accessories</button>
+                        <button class="filter-btn" data-category="LIFESTYLE">Lifestyle</button>
+                    </div>
+                </div>
                 <div class="products-list"></div>
             </section>
           
@@ -39,32 +49,8 @@
         <div id="cartPage" class="cart-page" style="display: none;">
 
             <header class="cart-page-header">
-                <div class="cart-page-logo"  onclick="showHomePage()">
-                      <span class="cart-header-bag">👜</span>
+                <div class="cart-page-logo"  onclick="showHomePage()" style="cursor: pointer;">
                       <span>MiniShop</span>
-                </div>
-                <nav class="cart-header-nav">
-                    <a href="#homepage"  onclick="showHomePage()">Home</a>
-                    <a href="#"  onclick="showHomePage()">Products</a>
-                    <a href="#">Categories</a>
-                    <a href="#">About</a>
-                </nav>
-                <div class="cart-header-search">
-                    <span>⌕</span>
-                    <input type="text"  placeholder="Search products... ">
-                </div>
-                <div class="cart-header-icons">
-                    <div class="cart-header-icons">
-                        <span>♡</span>
-                        <small>0</small>
-                    </div>
-                    <div class="cart-header-icons">
-                        <span>🛒</span>
-                        <small id="cart-page-header-count">0</small>
-                    </div>
-                    <div class="cart-header-icon profile-icon">
-                        <span>👤</span>
-                    </div>
                 </div>
             </header>
 
