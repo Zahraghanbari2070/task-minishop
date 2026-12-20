@@ -8,7 +8,8 @@
        </div>
  
        <div class="product-info">
-         <h2>${product.name}</h2>
+         <span class="product-category">${product.category}</span>
+          <h2>${product.name}</h2>
        </div>
  
        <div class="product-button">
