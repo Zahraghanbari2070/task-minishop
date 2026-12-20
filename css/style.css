@@ -1530,3 +1530,20 @@ header,
         width: 100%;
     }
 }
+
+.no-products {
+  display: flex;
+  width: 100%;
+  text-align: center;
+  padding: 60px 20px;
+  color: #555;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-left: 280px;
+}
+
+.no-products h2 {
+  color: #3f5a40;
+  margin-bottom: 10px;
+}
