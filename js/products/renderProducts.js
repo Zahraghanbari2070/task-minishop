@@ -1,4 +1,14 @@
  export function renderProducts(products, productsList){
+
+  if (products.length === 0){
+    productsList.innerHTML =  `
+      <div class="no-products">
+        <h2>No products found!</h2>
+        <p>Sorry, no products match your search.</p>
+      </div>
+    `;
+    return;
+  }
  
  productsList.innerHTML = products.map(product => {
    return `
