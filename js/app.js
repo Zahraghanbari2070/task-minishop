@@ -26,8 +26,7 @@ function updateProducts() {
       selectedCategory === "All" ||
       product.category === selectedCategory;
 
-    const searchableText =
-      `${product.name} ${product.description}`.toLowerCase();
+    const searchableText = product.name.toLowerCase();
 
     const matchesSearch = searchableText.includes(searchTerm);
 
